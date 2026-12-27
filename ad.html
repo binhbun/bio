@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<body style="margin:0">
+<script>
+var ads = {
+    '300x250': ['1be0dbd7661cc5b080fd8aa0a59e9d8f', 300, 250],
+    '320x50':  ['4dc6cc3e1120d72e9424ee81367ae675', 320, 50],
+    '160x300': ['bd703cf9500034a93a8dbe2ddbe4919c', 160, 300]
+};
+var a = ads[location.hash.slice(1)];
+if (a) {
+    atOptions = { key: a[0], format: 'iframe', width: a[1], height: a[2], params: {} };
+    document.write('<script src="https://bicea.org/22/' + a[0] + '"><\/script>');
+}
+</script>
+</body>
